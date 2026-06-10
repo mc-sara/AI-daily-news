@@ -1,0 +1,3 @@
+# No required third-party Python packages.
+# The project currently uses the Python standard library only.
+# Optional: install xiaohongshu-cli separately if you want Xiaohongshu source support.

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+*token*
+*secret*
+*password*
+*cookies*
+*session*
+
+# Logs and caches
+*.log
+.cache/
+.tmp/
+tmp/
+
+# Local generated reports
+output/*.md
+output/*.json
+output/*.html
+!output/.gitkeep
+
+# Databases / private state
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
